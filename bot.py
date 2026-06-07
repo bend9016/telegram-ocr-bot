@@ -21,7 +21,7 @@ BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await update.message.reply_text(
-        "Hello! 👋 I am your OCR bot.\n\n"
+        "Hello! 👋 I am your OCR bot developed by Kon Khmer.\n\n"
         "Send me a photo or an image file, and I will extract the text from it for you.\n\n"
         "How to use:\n"
         "1. Send a clear photo of text or an image file.\n"
